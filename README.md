@@ -1,0 +1,1 @@
+if you found this, upx is to make the built file smaller, so for remote access trojans that are connected with discord, you dont need to buy nitro to send another stealer such as this one because the old file size was too big
